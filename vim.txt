@@ -1,0 +1,97 @@
+
+normal mode navigation
+gg 	- move to beginning of file
+GG 	- move to end of file
+[[ 	- move to previous "{"
+]] 	- move to next "{"
+{	- move to previous blank line
+}	- move to next blank line
+[{	- from inside a inner block, jump to start {
+]} 	- from inside a inner block, jump to end }
+
+v[i|a|t]<symbol>	- visual selection "in" / "around" / "till" symbol
+c[i|a|t]<symbol>	- change "in" / "around" / "till" symbol
+d[i|a|t]<symbol>	- delete "in" / "around" / "till" symbol
+
+>> 	replay last motion
+	.
+	// yes, just a dot
+
+>> find motions
+	--	f+<token> to move cursor to first occurance of <token>
+	--	; to repeat the f motion
+	--	F does the f motion in backward direction
+	
+>> delete till a token
+	--	dt<token>	deletes content from current cursor till first occurance of <token>
+					example dt ;  - deletes line content till ;
+	--	ct<token> 	similar to dt, plus moves in insert mode.
+	
+	
+>>	change word
+	-- 	ciw
+	--	caw
+
+
+>> 	replace full line - delete existing and move to insert mode
+Shift + S
+
+
+>> 	to repeat the last "f" search:
+
+; (semicolon) repeats the last search forward
+, (comma) repeats the last search backward
+
+So after f), you can use ; to find the next ) or , to find the previous one.
+
+
+----------- block insert --------
+query: 
+y_predict_n1 = 0.0f;
+y_predict_n2 = 0.0f;
+y_predict_n3 = 0.0f;
+change it so that i mention data type float before each of the variable name.
+
+Answer: 
+Position cursor at the start of first line
+Ctrl-v to enter visual block mode  ---- note its ctrl, not shift
+2j to select down 2 more lines
+I to insert at the beginning
+Type float 
+<Esc> to apply the change to all selected lines
+
+
+------------ text replacement - search, replace, replay --------------
+want to change all matching strings y_predict to my_predict in full file
+
+-- Using gn
+/y_predict<Enter>   # Search for the pattern
+cgn                 # Change the next match
+my_predict<Esc>     # Type new text
+n                   # Go to next match
+.                   # Repeat the change
+Keep pressing n. to repeat the change for each match. This is very interactive and gives you control.
+
+
+
+====================== custom keymaps ==================
+----- set paste, paste
+<leader>p
+
+--	comment single line
+<leader>c
+
+-- 	insert new line below
+<leader>n
+
+-- 	insert new line above
+<leader>N
+
+--	compile run in tmux pane
+<leader>r
+
+--	enable line numbers
+<leader>sn
+
+--	disable line numbers
+<leader>snn

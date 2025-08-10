@@ -1,0 +1,31 @@
+-- 	tmux prefix key
+	ctrl + b
+	
+--	tmux create new session
+	tmux
+
+--	show tmux sessions
+	tmux ls
+	
+--	attach to tmux session
+	tat <session-id>
+	
+--	kill all tmux sessions
+	tmux kill-server
+	
+--	tmux create split pane - vertically
+	prefix + |
+	(ctrl + b) (shift + |)
+	
+--	tmux create split pane - horizontally
+	prefix + -
+	(ctrl + b) (-)
+	
+-- 	resize pane
+	tmux resize-pane [-L | -R | -D | -U] <num-shifts>
+	example: to resize pane towards right "tmux resize-pane -R 10"
+	
+--	scroll in tmux buffer
+	prefix + [
+	now use vim bindings to scroll, copy etc.
+	-- after done, exit by 'q'

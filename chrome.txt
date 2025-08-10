@@ -1,0 +1,8 @@
+
+============== Chrome ===================
+1. 	open new tab -- 		Ctrl + t
+2.	close current tabl --	Ctrl + w
+3.	switch between tabs --	Ctrl + pgup / pgdwn    "OR" 	Ctrl + Tab
+4.	open new window --		Ctrl + n
+5.	close current window --	Alt + f4
+6.	reopen closed tab --	Ctrl + Shift + t

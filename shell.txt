@@ -1,0 +1,22 @@
+-- navigating on command line --
+
+1. 	jump to start of line
+	ctrl + a
+	
+2. 	jump to end of line
+	ctrl + e
+	
+3. 	move cursor ahead one word
+	ctrl + w
+	
+4. 	move cursor back one word
+	ctrl + b
+	
+5. 	delete next word
+	alt + n
+	
+6. 	delete previous word
+	alt + p
+	
+7.	delete from curstor pos till end
+	alt + e

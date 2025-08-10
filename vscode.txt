@@ -1,0 +1,16 @@
+-- 	open new terminal
+	ctrl + t
+	
+--	focus on terminal (brings cursor inside terminal panel)
+	ctrl + `
+	
+--	maximize terminal
+	ctrl + m
+	
+--	switch between terminals
+	ctrl + j
+
+--	toggle sidebar view
+	ctrl + b
+	
+	
